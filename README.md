@@ -8,11 +8,10 @@ I don't have one lane yet, and I'm fine with that. My process is simple: find so
 
 ## Things I've been building and exploring
 
-- 🌌 **Gargantua**: a WebGPU simulation of the black hole from Interstellar. Part physics, part graphics, part stubbornness.
-- 🔥 **IgnisAlert**: an SMS and IVR wildfire alert layer for van panchayats and ASHA workers in Kumaon and Garhwal, built for CodeSprint 2026.
+- 🌌 [**Stellar Sandbox**](https://github.com/Shadow4335/Stellar-Sandbox): a WebGPU simulation of the black hole from Interstellar. Part physics, part graphics, part stubbornness.
+- 🔥 [**IgnisAlert**](https://github.com/Shadow4335/IgnisAlert): an SMS and IVR wildfire alert layer for van panchayats and ASHA workers in Kumaon and Garhwal, built for CodeSprint 2026.
 - 🧪 **S&AI Practice Lab**: a lecture-wise quiz platform made from my course question bank.
-- 🧮 **MathVerse**: a maths learning platform I'm planning for my own first-year course.
-- 🧠 **A RAG app**: learning retrieval-augmented generation by building one instead of just reading about it.
+- 🧮 [**MathVerse**](https://github.com/Shadow4335/MathVerse): a maths learning platform I'm building for my own first-year course.
 
 I also do hackathons (CodeSprint, Hacko'Ween, Inkloom AI, coNSTruct). They're fast and messy, and I learn more in one night than in a week of tutorials.
 
